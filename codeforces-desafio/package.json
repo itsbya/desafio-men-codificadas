@@ -1,0 +1,15 @@
+{
+  "name": "codeforces-desafio",
+  "version": "1.0.0",
+  "description": "Resoluções em TypeScript para o desafio Codeforces da mentoria Codificadas.",
+  "scripts": {
+    "start:a": "npx ts-node src/2231A_Construct_an_Array.ts",
+    "start:c1": "npx ts-node src/2229C1_We_Be_Flipping_Easy.ts",
+    "start:b": "npx ts-node src/2231B_Another_Sorting_Problem.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^25.9.1",
+    "ts-node": "latest",
+    "typescript": "latest"
+  }
+}
